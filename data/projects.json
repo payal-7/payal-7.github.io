@@ -1,0 +1,251 @@
+[
+  {
+    "name": "AI-Based PDF Chatbot",
+    "description": "",
+    "category": "Python Development",
+    "technologies": [
+      "Python"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": true
+  },
+  {
+    "name": "Image Classifier",
+    "description": "",
+    "category": "Python Development",
+    "technologies": [
+      "Python"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Web Scraper",
+    "description": "",
+    "category": "Python Development",
+    "technologies": [
+      "Python"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "WhatsApp/Email Automation Bots",
+    "description": "",
+    "category": "Python Development",
+    "technologies": [
+      "Python"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Facial Recognition System",
+    "description": "",
+    "category": "AI/ML",
+    "technologies": [
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": true
+  },
+  {
+    "name": "AutoML Model Analyzer",
+    "description": "",
+    "category": "AI/ML",
+    "technologies": [
+      "Machine Learning"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Movie Genre Classifier",
+    "description": "",
+    "category": "AI/ML",
+    "technologies": [
+      "Machine Learning"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Sign Language Detection",
+    "description": "",
+    "category": "AI/ML",
+    "technologies": [
+      "Deep Learning"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Space Shooter Game",
+    "description": "",
+    "category": "Java Development",
+    "technologies": [
+      "Java"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Car Rental System",
+    "description": "",
+    "category": "Java Development",
+    "technologies": [
+      "Java"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "2D Platformer Game",
+    "description": "",
+    "category": "Java Development",
+    "technologies": [
+      "Java"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Plagiarism Detection Tool",
+    "description": "",
+    "category": "Java Development",
+    "technologies": [
+      "Java"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Network Packet Sniffer",
+    "description": "",
+    "category": "Cybersecurity",
+    "technologies": [
+      "Network analysis"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": true
+  },
+  {
+    "name": "Port Scanner",
+    "description": "",
+    "category": "Cybersecurity",
+    "technologies": [
+      "Network analysis"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Dynamic Graph Visualizer and Pathfinding Tool",
+    "description": "",
+    "category": "Data Structures and Algorithms",
+    "technologies": [
+      "DSA"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": true
+  },
+  {
+    "name": "Autocomplete System with Typo Correction",
+    "description": "",
+    "category": "Data Structures and Algorithms",
+    "technologies": [
+      "DSA"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Bank Management System",
+    "description": "",
+    "category": "Database Management",
+    "technologies": [
+      "MySQL",
+      "ER diagrams"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Character Modeling and Rigging",
+    "description": "",
+    "category": "Blender and Creative Projects",
+    "technologies": [
+      "Blender"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  },
+  {
+    "name": "Animated Short Film or Scene",
+    "description": "",
+    "category": "Blender and Creative Projects",
+    "technologies": [
+      "Blender"
+    ],
+    "github": "",
+    "liveDemo": "",
+    "image": "",
+    "status": "coming soon",
+    "featured": false
+  }
+]
